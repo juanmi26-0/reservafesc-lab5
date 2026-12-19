@@ -1,0 +1,59 @@
+:root {
+  font-family: Roboto, Calibri, system-ui, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: var(--ink);
+  background: var(--canvas);
+  font-weight: 400;
+  color-scheme: light;
+
+  --brand-red: #e30513;
+  --brand-dark: #9c0f06;
+  --brand-wine: #630b00;
+  --brand-gray: #3c3c3b;
+  --canvas: #faf8f7;
+  --paper: #fff;
+  --ink: #242322;
+  --muted: #655c58;
+  --control: #918683;
+  --divider: #d9cfcc;
+  --soft: #f5f0ef;
+  --danger-bg: #fce8e9;
+  --success: #185932;
+  --success-bg: #eaf6ed;
+  --radius: 0.875rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  line-height: 1.5;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--brand-red);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--danger-bg);
+  color: var(--brand-wine);
+}
